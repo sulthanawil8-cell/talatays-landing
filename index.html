@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Talatays — Coming Soon</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="brand">TALATAYS</header>
+
+    <section id="signup" class="content">
+      <h1>TALATAYS IS COMING</h1>
+      <p class="subtitle">Be one of the first to experience it.</p>
+
+      <form id="signupForm">
+        <div class="phone-wrap">
+          <div class="country">
+            <span class="flag">★</span>
+            <span class="chevron">⌄</span>
+          </div>
+          <input
+            id="phone"
+            type="tel"
+            inputmode="tel"
+            placeholder="Phone Number"
+            required
+            aria-label="Phone Number"
+          >
+        </div>
+
+        <button type="submit">SUBSCRIBE</button>
+      </form>
+
+      <p class="legal">
+        By submitting this form, you consent to receive informational
+        (e.g., order updates) and/or marketing texts from Talatays.
+        Consent is not a condition of purchase. Msg &amp; data rates may apply.
+        Msg frequency varies. Unsubscribe at any time by replying STOP.
+        Text HELP for help. You also agree to our
+        <a href="#">Privacy Policy</a> &amp; <a href="#">Terms</a>.
+      </p>
+    </section>
+
+    <section id="success" class="success hidden">
+      <h1>THANK YOU FOR SIGNING UP</h1>
+      <p>A message has been sent to confirm your details.</p>
+    </section>
+  </main>
+
+  <script>
+    const form = document.getElementById("signupForm");
+    const signup = document.getElementById("signup");
+    const success = document.getElementById("success");
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      signup.classList.add("hidden");
+      success.classList.remove("hidden");
+      window.scrollTo({top: 0, behavior: "smooth"});
+    });
+  </script>
+</body>
+</html>
